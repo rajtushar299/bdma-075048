@@ -1,0 +1,23 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Boulder | EV charging operations</title>
+<style>
+*{box-sizing:border-box}body{background:#eff4f6;color:#123044;font:15px "Segoe UI",sans-serif;margin:0;font-variant-numeric:tabular-nums}main{max-width:1250px;margin:auto;padding:24px}header,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}small{color:#12685e;letter-spacing:2px;font-weight:700}h1{font-size:32px;margin:4px 0 0;letter-spacing:-1px}select,button{font:inherit;background:white;color:inherit;border:1px solid #b7cdd4;border-radius:7px;padding:7px 13px;cursor:pointer}section{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:15px 0}#stats{grid-template-columns:repeat(4,1fr);background:#103146;color:white;padding:18px 24px;border-radius:13px}strong{display:block;font-size:29px;color:#99efce}article{background:white;padding:18px 22px;border:1px solid #dbe5e9;border-radius:13px}h2{font-size:20px;margin:0 0 4px}p,footer{font-size:14px;color:#486371;margin:3px 0 12px}.row{display:grid;grid-template-columns:144px auto 72px;gap:10px;align-items:center;font-size:13px;margin:14px 0}.row b{text-align:right;font-size:15px}i{background:#eef3f6;border-radius:3px}em{display:block;height:13px;border-radius:3px;background:#cf5c32}#right em{background:#078579}button[aria-pressed=true]{background:#103146;color:white}#months{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}#months button{display:flex;justify-content:space-between}a{color:#08685f}footer{margin-top:14px}#note{margin:12px 0 0} @media(max-width:880px){section{grid-template-columns:1fr}#stats,#months{grid-template-columns:1fr 1fr}main{padding:12px}.row{grid-template-columns:120px auto 60px;font-size:11px}article{padding:14px}strong{font-size:22px}}
+</style><main><header><div><small>BOULDER, COLORADO &nbsp; / &nbsp; LEVEL 2 &nbsp; / &nbsp; 2023</small><h1>EV charging operations</h1></div><div><label>Period &nbsp;<select id=period><option value="">July – November</option></select></label> <button id=reset>Reset</button></div></header>
+<section id=stats></section><section><article><h2>Where do sessions deliver no energy?</h2><p id=ls></p><div id=left></div></article><article><h2>Where is connected time going unused?</h2><p id=rs></p><div id=right></div></article></section>
+<article><div class=line><h2>Monthly zero-energy rate</h2><p>Choose a month to filter both rankings</p></div><div id=months></div><p id=note></p></article>
+<footer>City of Boulder Open Data · Historical snapshot · BDMA 075048 <a href="https://github.com/rajtushar299/bdma-075048/tree/main/assignment2">Queries and methodology ↗</a></footer></main>
+<script>
+const data=DATAHERE, el=id=>document.getElementById(id), fmt=(v,d=0)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}),pct=(x,n)=>fmt(100*x/n,2)+'%',sel=el('period'),names=['July','August','September','October','November'];
+const sum=a=>a.reduce((t,r)=>t.map((v,i)=>v+r[i+2]),[0,0,0,0,0,0]);
+names.forEach((name,i)=>{let k=String(i+7).padStart(2,'0');sel.add(new Option(name,k));let [n,z]=sum(data.filter(r=>r[0]==k)),b=document.createElement('button');b.innerHTML=name+'<b>'+pct(z,n)+'</b>';b.onclick=()=>{sel.value=k;draw()};el('months').append(b)});
+function draw(){let k=sel.value,a=data.filter(r=>!k||r[0]==k),[n,z,w,q,h,c]=sum(a),min=k?40:200;
+el('stats').innerHTML=[[fmt(n),'Sessions'],[fmt(w/1000,1),'Energy delivered · kWh'],[pct(z,n),fmt(z)+' zero-energy sessions'],[fmt(h/3600,2),'Non-charging hours¹']].map(([v,l])=>'<div><strong>'+v+'</strong>'+l+'</div>').join('');
+let rows=Array.from(new Set(a.map(r=>r[1])),s=>[s,...sum(a.filter(r=>r[1]==s))]);
+function bars(id,pos,fn,unit){let list=rows.filter(r=>r[pos]>=min).sort((x,y)=>fn(y)-fn(x)||x[0].localeCompare(y[0])).slice(0,5);
+el(id).innerHTML=list.map(r=>'<div class=row title="'+r[pos]+' qualifying sessions"><span>'+r[0]+'</span><i><em style="width:'+fn(r)*100/fn(list[0])+'%"></em></i><b>'+fmt(fn(r),2)+unit+'</b></div>').join('')}
+bars('left',1,r=>100*r[2]/r[1],'%');bars('right',4,r=>r[5]/3600,' h');
+el('ls').textContent='Zero Wh ÷ all sessions · minimum '+min+' starts per station';
+el('rs').textContent='Connected minus charging hours · minimum '+min+' eligible sessions';
+el('note').textContent='¹ '+fmt(q)+' sessions delivered energy and lasted at most 24 hours. Non-charging time accounts for '+pct(h,c)+' of their connected time. Zero energy alone cannot establish a fault.';
+[...el('months').children].forEach((b,i)=>b.setAttribute('aria-pressed',k===String(i+7).padStart(2,'0')))}
+sel.onchange=draw;el('reset').onclick=()=>{sel.value='';draw()};draw()
+</script></html>
