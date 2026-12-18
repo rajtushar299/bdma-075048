@@ -3,20 +3,22 @@
 1 0 obj
 <<
 /Producer (pypdf)
-/Title (CoalGuard \174 Daily coal stocks and MongoDB relationships)
+/Title (CoalGuard \174 Supply chain analysis)
+/Author (Tushar Raj)
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
 /Count 2
-/Kids [ 4 0 R 11 0 R ]
+/Kids [ 4 0 R 14 0 R ]
 >>
 endobj
 3 0 obj
 <<
 /Type /Catalog
 /Pages 2 0 R
+/Outlines 13 0 R
 >>
 endobj
 4 0 obj
@@ -96,11 +98,33 @@ endobj
 endobj
 11 0 obj
 <<
-/Annots [ 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ]
-/Contents 17 0 R
+/D [ 4 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+12 0 obj
+<<
+/A 11 0 R
+/Title (Coal inventory and monthly shortfalls)
+/Parent 13 0 R
+/Count 0
+/Next 25 0 R
+>>
+endobj
+13 0 obj
+<<
+/First 12 0 R
+/Count 2
+/Last 25 0 R
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ]
+/Contents 20 0 R
 /MediaBox [ 0 0 595 842 ]
 /Resources <<
-/Font 18 0 R
+/Font 21 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -110,7 +134,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-12 0 obj
+15 0 obj
 <<
 /A <<
 /S /URI
@@ -123,7 +147,7 @@ endobj
 /Type /Annot
 >>
 endobj
-13 0 obj
+16 0 obj
 <<
 /A <<
 /S /URI
@@ -136,7 +160,7 @@ endobj
 /Type /Annot
 >>
 endobj
-14 0 obj
+17 0 obj
 <<
 /A <<
 /S /URI
@@ -149,7 +173,7 @@ endobj
 /Type /Annot
 >>
 endobj
-15 0 obj
+18 0 obj
 <<
 /A <<
 /S /URI
@@ -162,7 +186,7 @@ endobj
 /Type /Annot
 >>
 endobj
-16 0 obj
+19 0 obj
 <<
 /A <<
 /S /URI
@@ -175,7 +199,7 @@ endobj
 /Type /Annot
 >>
 endobj
-17 0 obj
+20 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 2362
@@ -184,13 +208,13 @@ stream
 Gau0E?$"c/&q/*0fU'mj*L5_&q!ljRCaX@04,p@(IE@EQ+s@7I8Z2W'7K)n'Z%-@BE@Rr"SJaMR)=G>4h6Ua^#X\G&dJ'XEGWga&haA$p0V(Rq"t<5qK?NM[&;$,]7@`A`.*==MHLZl1NhN7q_k?Mnil@12CmmU$L+mK'gGeS=0B)?skBHBDK6M7lqX!A2mH+$&bnTNrO7`DD`V%p@jk8JGe_;%S-i+=M+(>#ZI=;ai7@HUU7.pj0MR,9<pCSQBKG550JWsdWd^A?UlJa[7dI:JBc7J)"!:O[$V-3?&>!aejC$`%sj2W]&_\dtNARS`oN3KD)G4@;8+f-H55'iAjo]]bL>f//n\3"\tZS3tSQZo10Yi&SBl77R(Xq>^piq\(SjQVipTmrBMNe#(\YcpBW>/:(5J%1]I_`&W:*(`W!\E[hNiI^eDITO,D%40qab@Uk>$8:jo<BZ^:V`5YOcGOMC\$H$ZQr0Mt<=>O,4N^iLPrPbq^.pT(qgGggj2@iY2PJ0s+F?"f=dd]j_oNTc:\BWf<(bcVKIM7On60uCF'NB&2p8FVn5+,kl,@tW<$-2>)#n_M\5m>roY#7[rYE3V/TD>d/1skS;7\C6Kh"mTpn[E<&#ZG73C6,2^qKk"FY.ejCYr>;(d*W!8Y',kW=K_.;dM@]&lY`h[ph[4`8TiO0Fog-Hc!X*hIZF0\mFXGIC)!mlP+g7ZkFj[GOn8[[?q@#H)nV4q\7GU+.8^.$hVM+MqsBMf+Y*ilt+/*_h>r:$P?07]NF7SS-:54C;q5X&bHE6hJG^nZQ]b)11tjqJtB*`$Is49;3ciq^N7rNA;<3t1Eo9[3#V,&MG%fZ&b@'eDitpY:2XIB<=;qn@JBu-eg>o'(cqKU+@(+Xp]O\$Q6)2=>95:HCuLB[Sp?$kLK/u.@k:u75Lb'j!At<SAI'92m,RN#`Z7k)cn>QoB-Bu&F>0S6ZcpYs4;t`O"uAs.6`no[XC[I'"i52!qeVjsh(2-)T\U$!i888T##EEYFQI+sCE#WTEZ-.URAan38Bj>m6Q0%@d=D%!WW\UkWlSQNC!"AfMF^+rEL`i>J.8Pjcd<>$,#/aDd9.W+SsE]V=dq[SFR.'-O6A\#XDsfeF1i,p1.8rA7C?kX+PW0BN0hDS^/JG;(o:'Ya%8G3%nD`XJd$._+mm[@e44#9f$]Qio\>S`>GqQl<6@%ACcX/2."Qu>6">\D'(nmT(ueG9SM9QlgP>dGG6.VMeZn;CgI\6b3)E<\$1im)(ALH`.9Z:")qIY%r?J'2Er%?ei.Rk,=G@Y.(V@48*jlq`(:SoXgRq>-pA60)+:Q,C_*^GelDK)%LP]#ZfabN5+q?2D-CPu=HV\U\7Mu5A:)=kcoa0oUL=lsa5ICakpZeA]`TZTZPgO-X?-S>TO8k>d:\&=;=1@=SasXFi[f&;<bAmCY!^<^2D$_rO@_(A3b:39P3\M9&Qc'`rGQ'sQ.-R#ir&O8LQi6(GTq?k`EZr'T'L0F530(Pq;f&!YGuFPOJW(iNmbpar<gna+KZ6rO./XBm1qq"M?7G5fg`E!Y>U^o>(,,I*HM.6'8N7ISQlO?5+r7tr(l[8ZXEa+K_pu`Ohub&5^XlF0&H*(Cb`Mm`J83MnSH.Ne+Wb[.&>D.6&mf>:`hJKW8]8ao5$e"&Jc*YP/oOhj=@u9FDU%AJ-B@g`johl;3jN)k0cdO&Pi%0QG&>(gg3;`W3#X73Od-S%B?H]$%U06`I&=]\n0eiX`?H2@a?]E.I5B)8UXn91g*1g,@LWrk?],,,d\eP5!H>S*8X4$pfseENm.-"YSLThh:0P-N?Bp[NYTF(EnDN3n3^6Un4Q2<UGg)rZ3+pMtfFF*Yf"fp5UWe4DEV=@1cPM1H);:?-[g>`nk1p(HIt5/_s+@@&=RmA4O9#,?4dO)!8lQ4WP26jSDas7F>TT[AS1fS=BR#&&I-N<+\^W2dZ7QRE$ac>A*n#A0[HqZ*7UZ_&U=*'4jX1a)FM'](OqAA3%<BWVE^L&[]r/goQ3E/h2qIEU=VoMh:&?Rmrmj&n]3i,:Gg@JO&lHMI\;i#U+>1DPB.pls)/AFD4)sJdKQX4&/dA8X[]rmC-T+Cjd=d54o-ZN=&p_NR[^rAVI#M9;hCYPL':ZKfh5J$#"-*?;IVPcK"?4u(\5$c7?]tehbl>PlJRd6hY>]ZjAt#mhi1ndu)7rMB.5s%V`5CY(YB']WGCJP8VZ?tq0;4Z7"S9"6kj:I=MDpfm`_LJbU>ge;D@g8M=!"qWLg5(*jM@e994uZ?6mF1_=PUC\6M&e)+sS(pq9Us;H$`t:L&4X_eE8@?L1XKRC(7Re`AMjC`B2pmn@*;76naR1duO&`jRDI7e=.[7~>
 endstream
 endobj
-18 0 obj
+21 0 obj
 <<
-/F1 19 0 R
-/F2 20 0 R
+/F1 22 0 R
+/F2 23 0 R
 >>
 endobj
-19 0 obj
+22 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -199,7 +223,7 @@ endobj
 /Type /Font
 >>
 endobj
-20 0 obj
+23 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -208,35 +232,55 @@ endobj
 /Type /Font
 >>
 endobj
+24 0 obj
+<<
+/D [ 14 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+25 0 obj
+<<
+/A 24 0 R
+/Title (MongoDB relationships and dispatch decisions)
+/Prev 12 0 R
+/Parent 13 0 R
+/Count 0
+>>
+endobj
 xref
-0 21
+0 26
 0000000000 65535 f 
 0000000015 00000 n 
-0000000122 00000 n 
-0000000188 00000 n 
-0000000237 00000 n 
-0000000450 00000 n 
-0000000731 00000 n 
-0000000956 00000 n 
-0000003185 00000 n 
-0000003227 00000 n 
-0000003334 00000 n 
-0000003447 00000 n 
+0000000121 00000 n 
+0000000187 00000 n 
+0000000253 00000 n 
+0000000466 00000 n 
+0000000747 00000 n 
+0000000972 00000 n 
+0000003201 00000 n 
+0000003243 00000 n 
+0000003350 00000 n 
+0000003463 00000 n 
+0000003512 00000 n 
+0000003628 00000 n 
 0000003686 00000 n 
-0000003968 00000 n 
-0000004194 00000 n 
-0000004465 00000 n 
-0000004733 00000 n 
-0000005005 00000 n 
-0000007460 00000 n 
-0000007504 00000 n 
-0000007612 00000 n 
+0000003925 00000 n 
+0000004207 00000 n 
+0000004433 00000 n 
+0000004704 00000 n 
+0000004972 00000 n 
+0000005244 00000 n 
+0000007699 00000 n 
+0000007743 00000 n 
+0000007851 00000 n 
+0000007964 00000 n 
+0000008014 00000 n 
 trailer
 <<
-/Size 21
+/Size 26
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-7725
+8137
 %%EOF

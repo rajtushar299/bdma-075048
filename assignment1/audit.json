@@ -86,5 +86,14 @@
     ]
   },
   "synthetic_requests": 127,
-  "simulated_kt": 23159.2
+  "simulated_kt": 23159.2,
+  "single_source_station_days": 66059,
+  "paired_source_station_days": 724,
+  "closing_snapshot": {
+    "date": "2025-03-03",
+    "reporting_stations": 188,
+    "positive_targets": 186,
+    "below_target": 127
+  },
+  "shortfall_rate_percent": 73.48
 }

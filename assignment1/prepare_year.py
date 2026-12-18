@@ -1,4 +1,11 @@
+"""CoalGuard | Prepare a station register and one observation per station-day.
+
+I retain each utility label but count a repeated measurement only once.
+The checks below target the original, hash-verified India Data Portal export.
+"""
 import csv,json,collections,datetime,hashlib,pathlib
+if not __debug__:
+ raise RuntimeError("Run without -O so that the validation checks are enabled.")
 p=pathlib.Path('daily-coal-stocks.csv')
 assert hashlib.sha256(p.read_bytes()).hexdigest()=='474ff99b88cc3f5cc3f5f9c3c2972104f8fd4bd6da09c3f31a9a023470a98ad2'
 stations={};seen=set(); data={}; counts=collections.Counter()
@@ -18,6 +25,9 @@ with p.open(encoding='utf-8-sig',newline='') as f:
    a=data[key];assert a[0]==v
    a[1].append(i);a[2].append(r['utility']);a[3].append(r['sector']);continue
   data[key]=[v,[i],[r['utility']],[r['sector']],r['mode_of_transport'],r['state_code']]
+assert len(seen)==67507 and len(data)==66783
+assert all(len(row[1])==len(row[2])==len(row[3]) for row in data.values())
+assert collections.Counter(len(row[1]) for row in data.values())=={1:66059,2:724}
 with open('inventory_1y.json','w',encoding='utf8') as out:
  for (sid,day),((mw,req,rec,use,norm,nd,dom,imp,total,days,plf,pct,status,note),ids,util,sector,mode,code) in data.items():
   bad=None if dom is None or imp is None else abs(dom+imp-total)>.015

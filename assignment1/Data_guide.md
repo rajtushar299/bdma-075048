@@ -1,6 +1,6 @@
 # Model and validation log
 
-One station has many observations. Each observation has at most one simulated closing request. The station reference avoids repeating names. Stock components and parallel utility and sector arrays belong to the same observation. The request keeps its observation ID for traceability.
+I used the station and reporting date together to identify a reading. One station has many observations. Each observation has at most one simulated closing request. The station reference avoids repeating names. Stock components and parallel utility and sector arrays belong to the same observation. The request keeps its observation ID for traceability.
 
 | Collection and field | BSON type | Meaning and constraints |
 |---|---|---|
@@ -14,6 +14,16 @@ One station has many observations. Each observation has at most one simulated cl
 | received, used | numbers | Daily receipts and consumption in thousand tonnes, nonnegative. Check completeness before computing cover. |
 | days, critical, mismatch | nullable number, string, nullable boolean | Missing days allowed. Critical or None. Component flag is null if components are unavailable. |
 | simulated_requests._id, sid, date, quantity_kt, origin | integer, integer, date, number, string | Required observation key, station, closing date, positive gap in thousand tonnes and synthetic label. |
+
+## Relationship checks
+
+| Question | Check | Expected result |
+|---|---|---|
+| Does every station reference resolve? | Q13 joins sid to power_stations._id. | 0 missing links |
+| Can a station report twice on one date? | Q08 enforces uniqueness on date and sid. | One document at most |
+| Can I trace a request to its reading? | Q19 carries the source _id through the projection. | One or zero requests per reading |
+
+[Collection model](CoalGuard_ERD.png) · [Source records](ERD_04_Source_Lineage.png) · [Analytical relationships](ERD_05_Analytical_Model.png)
 
 ## Illustrative documents with invented values
 
