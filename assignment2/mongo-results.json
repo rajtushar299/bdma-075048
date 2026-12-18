@@ -1,0 +1,324 @@
+{
+  "audit": [
+    {
+      "totals": [
+        {
+          "n": 13192,
+          "wh": 114076754,
+          "zero": 2340,
+          "days": 153,
+          "stations": 38
+        }
+      ],
+      "invalid": [],
+      "long": [
+        {
+          "n": 172
+        }
+      ],
+      "turnover": [
+        {
+          "_id": null,
+          "n": 10691,
+          "seconds": 24954956,
+          "connected": 105866131
+        }
+      ]
+    }
+  ],
+  "reliability": [
+    {
+      "_id": "CARPENTER PARK2",
+      "n": 980,
+      "zero": 454,
+      "pct": 46.33,
+      "rank": 1
+    },
+    {
+      "_id": "N BOULDER REC 1",
+      "n": 1190,
+      "zero": 494,
+      "pct": 41.51,
+      "rank": 2
+    },
+    {
+      "_id": "CARPENTER PARK1",
+      "n": 1205,
+      "zero": 472,
+      "pct": 39.17,
+      "rank": 3
+    },
+    {
+      "_id": "REC CENTER ST1",
+      "n": 849,
+      "zero": 192,
+      "pct": 22.61,
+      "rank": 4
+    },
+    {
+      "_id": "REC CENTER ST2",
+      "n": 851,
+      "zero": 141,
+      "pct": 16.57,
+      "rank": 5
+    },
+    {
+      "_id": "1500PEARL2",
+      "n": 499,
+      "zero": 69,
+      "pct": 13.83,
+      "rank": 6
+    },
+    {
+      "_id": "ALPINE ST1",
+      "n": 332,
+      "zero": 33,
+      "pct": 9.94,
+      "rank": 7
+    },
+    {
+      "_id": "1104 SPRUCE1",
+      "n": 630,
+      "zero": 49,
+      "pct": 7.78,
+      "rank": 8
+    },
+    {
+      "_id": "1500PEARL1",
+      "n": 312,
+      "zero": 21,
+      "pct": 6.73,
+      "rank": 9
+    },
+    {
+      "_id": "1100WALNUT1",
+      "n": 437,
+      "zero": 28,
+      "pct": 6.41,
+      "rank": 10
+    },
+    {
+      "_id": "BASELINE ST1",
+      "n": 1121,
+      "zero": 55,
+      "pct": 4.91,
+      "rank": 11
+    },
+    {
+      "_id": "EAST REC",
+      "n": 1162,
+      "zero": 55,
+      "pct": 4.73,
+      "rank": 12
+    },
+    {
+      "_id": "ATRIUM ST1",
+      "n": 518,
+      "zero": 24,
+      "pct": 4.63,
+      "rank": 13
+    },
+    {
+      "_id": "1000WALNUT1",
+      "n": 222,
+      "zero": 9,
+      "pct": 4.05,
+      "rank": 14
+    },
+    {
+      "_id": "VALMONT ST1",
+      "n": 536,
+      "zero": 20,
+      "pct": 3.73,
+      "rank": 15
+    },
+    {
+      "_id": "VALMONT ST2",
+      "n": 923,
+      "zero": 25,
+      "pct": 2.71,
+      "rank": 16
+    },
+    {
+      "_id": "AIRPORT ST1",
+      "n": 202,
+      "zero": 3,
+      "pct": 1.49,
+      "rank": 17
+    }
+  ],
+  "turnover": [
+    {
+      "_id": "N BOULDER REC 1",
+      "n": 693,
+      "over30": 155,
+      "hours": 691.69
+    },
+    {
+      "_id": "ATRIUM ST1",
+      "n": 494,
+      "over30": 147,
+      "hours": 643.14
+    },
+    {
+      "_id": "1500PEARL2",
+      "n": 413,
+      "over30": 90,
+      "hours": 511.39
+    },
+    {
+      "_id": "REC CENTER ST2",
+      "n": 710,
+      "over30": 135,
+      "hours": 400.4
+    },
+    {
+      "_id": "REC CENTER ST1",
+      "n": 657,
+      "over30": 133,
+      "hours": 334.93
+    },
+    {
+      "_id": "BASELINE ST1",
+      "n": 1066,
+      "over30": 147,
+      "hours": 302.47
+    },
+    {
+      "_id": "CARPENTER PARK1",
+      "n": 733,
+      "over30": 130,
+      "hours": 275.07
+    },
+    {
+      "_id": "ALPINE ST1",
+      "n": 297,
+      "over30": 103,
+      "hours": 269.89
+    },
+    {
+      "_id": "EAST REC",
+      "n": 1107,
+      "over30": 111,
+      "hours": 231.48
+    },
+    {
+      "_id": "CARPENTER PARK2",
+      "n": 526,
+      "over30": 89,
+      "hours": 196.24
+    },
+    {
+      "_id": "VALMONT ST2",
+      "n": 898,
+      "over30": 82,
+      "hours": 150.94
+    },
+    {
+      "_id": "VALMONT ST1",
+      "n": 516,
+      "over30": 61,
+      "hours": 148.3
+    },
+    {
+      "_id": "1104 SPRUCE1",
+      "n": 581,
+      "over30": 75,
+      "hours": 127.64
+    },
+    {
+      "_id": "1000WALNUT1",
+      "n": 213,
+      "over30": 32,
+      "hours": 89.35
+    },
+    {
+      "_id": "1100WALNUT1",
+      "n": 409,
+      "over30": 50,
+      "hours": 87.36
+    },
+    {
+      "_id": "1500PEARL1",
+      "n": 291,
+      "over30": 21,
+      "hours": 42.41
+    }
+  ],
+  "trend": [
+    {
+      "_id": "2023-07",
+      "n": 2713,
+      "zero": 465,
+      "wh": 22494549,
+      "pct": 17.14,
+      "prev": null,
+      "changePP": null
+    },
+    {
+      "_id": "2023-08",
+      "n": 2731,
+      "zero": 382,
+      "wh": 25269681,
+      "pct": 13.99,
+      "prev": 17.14,
+      "changePP": -3.15
+    },
+    {
+      "_id": "2023-09",
+      "n": 2783,
+      "zero": 559,
+      "wh": 22713731,
+      "pct": 20.09,
+      "prev": 13.99,
+      "changePP": 6.1
+    },
+    {
+      "_id": "2023-10",
+      "n": 2592,
+      "zero": 492,
+      "wh": 22418981,
+      "pct": 18.98,
+      "prev": 20.09,
+      "changePP": -1.11
+    },
+    {
+      "_id": "2023-11",
+      "n": 2373,
+      "zero": 442,
+      "wh": 21179812,
+      "pct": 18.63,
+      "prev": 18.98,
+      "changePP": -0.35
+    }
+  ],
+  "durationCheck": [
+    {
+      "_id": 0,
+      "n": 752
+    },
+    {
+      "_id": 60,
+      "n": 1286
+    },
+    {
+      "_id": 300,
+      "n": 66
+    },
+    {
+      "_id": 1800,
+      "n": 225
+    },
+    {
+      "_id": "24h+",
+      "n": 11
+    }
+  ],
+  "sensitivity": [
+    {
+      "_id": null,
+      "n": 10852,
+      "seconds": 71129136
+    }
+  ]
+}
