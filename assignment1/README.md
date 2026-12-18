@@ -33,3 +33,20 @@ Below-target stock was common across the year. On the closing date, the more use
 Three dates have no reports. Gaps break streaks. Stock cover assumes recent consumption continues without receipts. A target shortfall alone cannot establish an outage. The request collection is a simulation built from observed data.
 
 AI assisted with data preparation, MongoDB code, analysis and report design. The screenshots capture execution in MongoDB Compass.
+
+
+## Detailed entity relationship diagrams
+
+The overview above shows all three collections. These views connect the fields in the [data dictionary](Data_guide.md) to the [MongoDB queries](queries.js).
+
+### Station and daily inventory · Q08, Q13 and Q15
+
+![Station and daily inventory](ERD_01_Station_Inventory.png)
+
+### Stock embedded in each reading · Q07
+
+![Stock embedded in each reading](ERD_02_Embedded_Stock.png)
+
+### Simulated replenishment requests · Q19 and Q20
+
+![Simulated replenishment requests](ERD_03_Simulated_Requests.png)
